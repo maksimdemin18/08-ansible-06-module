@@ -1,7 +1,7 @@
 # my_own_namespace.yandex_cloud_elk
 
 Учебная коллекция Ansible для домашнего задания «Создание собственных модулей».
-Автор: Дёмин Максим Сергеевич, [@maxihomademon](https://github.com/maxihomademon).
+Автор: Дёмин Максим Сергеевич, [@maxihomademon](https://github.com/maksimdemin18).
 
 **[Отчёт по выполнению — HOMEWORK.md](HOMEWORK.md)**
 
