@@ -1,6 +1,6 @@
 # Домашнее задание 6. Создание собственных модулей
 
-**Выполнил:** Дёмин Максим Сергеевич, [@maxihomademon](https://github.com/maxihomademon).
+**Выполнил:** Дёмин Максим Сергеевич, [@maxihomademon](https://github.com/maksimdemin18).
 
 В работе подготовил модуль Ansible для создания текстового файла, добавил его в коллекцию и сделал роль для вызова модуля. Проверил отдельный модуль, повторное выполнение playbook и использование коллекции после установки из локального архива. Выполнял основную часть задания.
 
@@ -12,7 +12,7 @@
 - [Роль create_file](roles/create_file).
 - [Установочный архив версии 1.0.0](artifacts/my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz).
 - [Контрольная сумма архива](artifacts/SHA256SUMS).
-- [Версия с тегом 1.0.0](https://github.com/maxihomademon/08-ansible-06-module/tree/1.0.0).
+- [Версия с тегом 1.0.0](https://github.com/maksimdemin18/08-ansible-06-module/tree/1.0.0).
 
 ## 1. Подготовка окружения
 
