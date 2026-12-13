@@ -1,0 +1,43 @@
+---
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+
+readme: README.md
+
+authors:
+  - "Дёмин Максим Сергеевич (@maxihomademon)"
+
+description: Учебная коллекция с модулем для создания текстового файла и ролью для его вызова.
+
+license:
+  - GPL-3.0-or-later
+
+tags:
+  - learning
+  - files
+  - linux
+
+dependencies: {}
+
+repository: https://github.com/maxihomademon/08-ansible-06-module
+documentation: https://github.com/maxihomademon/08-ansible-06-module/blob/main/README.md
+homepage: https://github.com/maxihomademon/08-ansible-06-module
+issues: https://github.com/maxihomademon/08-ansible-06-module/issues
+
+build_ignore:
+  - .git
+  - .gitignore
+  - .venv
+  - venv
+  - __pycache__
+  - '*.pyc'
+  - .pytest_cache
+  - artifacts
+  - docs
+  - HOMEWORK.md
+  - PUBLISH.md
+  - tests
+  - collections
+  - '*.tar.gz'
+  - '*.zip'

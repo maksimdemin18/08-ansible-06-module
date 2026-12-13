@@ -1,0 +1,19 @@
+{
+    "changed": true,
+    "path": "/tmp/my_own_module_local.txt",
+    "uid": 1000,
+    "gid": 1000,
+    "owner": "demin",
+    "group": "demin",
+    "mode": "0664",
+    "state": "file",
+    "size": 84,
+    "invocation": {
+        "module_args": {
+            "path": "/tmp/my_own_module_local.txt",
+            "content": "Привет, Ansible!\nФайл создан собственным модулем.\n"
+        }
+    }
+}
+Привет, Ansible!
+Файл создан собственным модулем.

@@ -1,0 +1,14 @@
+---
+- name: Check my own module
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  vars:
+    ansible_python_interpreter: "{{ ansible_playbook_python }}"
+  tasks:
+    - name: Create a text file
+      my_own_module:
+        path: /tmp/my_own_module_playbook.txt
+        content: |
+          Привет, Ansible!
+          Проверка идемпотентности собственного модуля.

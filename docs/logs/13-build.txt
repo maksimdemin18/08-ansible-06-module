@@ -1,0 +1,3 @@
+/home/demin/ansible-module-hw/ansible/lib/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+Created collection for my_own_namespace.yandex_cloud_elk at /home/demin/ansible-module-hw/my_own_namespace/yandex_cloud_elk/artifacts/my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz

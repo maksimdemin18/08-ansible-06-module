@@ -1,0 +1,5 @@
+---
+create_file_path: /tmp/my_own_module_role.txt
+create_file_content: |
+  Привет, Ansible!
+  Этот файл создан ролью из моей коллекции.

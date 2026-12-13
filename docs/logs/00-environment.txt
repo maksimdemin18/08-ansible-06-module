@@ -1,0 +1,25 @@
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+Python 3.14.4
+/home/demin/ansible-module-hw/ansible/lib/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+ansible [core 2.20.12] (detached HEAD d343551dec) last updated 2026/12/13 17:39:46 (GMT +300)
+  config file = None
+  configured module search path = ['/home/demin/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/demin/ansible-module-hw/ansible/lib/ansible
+  ansible collection location = /home/demin/.ansible/collections:/usr/share/ansible/collections
+  executable location = /home/demin/ansible-module-hw/ansible/bin/ansible
+  python version = 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] (/home/demin/ansible-module-hw/ansible/venv/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)

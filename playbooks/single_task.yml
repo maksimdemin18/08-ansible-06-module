@@ -1,0 +1,11 @@
+---
+- name: Check my own module from the collection
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Create a text file
+      my_own_namespace.yandex_cloud_elk.my_own_module:
+        path: "{{ demo_file_path | default('/tmp/my_own_module_installed.txt') }}"
+        content: |
+          Привет, Ansible!
+          Модуль установлен из локального архива коллекции.

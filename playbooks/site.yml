@@ -1,0 +1,6 @@
+---
+- name: Create a text file using the collection role
+  hosts: all
+  gather_facts: false
+  roles:
+    - role: my_own_namespace.yandex_cloud_elk.create_file

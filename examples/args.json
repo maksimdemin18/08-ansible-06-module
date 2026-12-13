@@ -1,0 +1,6 @@
+{
+  "ANSIBLE_MODULE_ARGS": {
+    "path": "/tmp/my_own_module_local.txt",
+    "content": "Привет, Ansible!\nФайл создан собственным модулем.\n"
+  }
+}
